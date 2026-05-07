@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ELOYD-AUXz7XnpQWTlk7">
+    <mxGraphModel dx="1703" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-3" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1Vy0sr1FWib1B2Uip8jr-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;5&quot; style=&quot;white-space: pre;&quot;&gt;Nurse sends request&lt;br/&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;7&quot;&gt;Patient_ID, Dept_ID &lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="160" x="360" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-5" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1Vy0sr1FWib1B2Uip8jr-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;17&quot; style=&quot;white-space: pre;&quot;&gt;Procedure Master Start&lt;br/&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;19&quot;&gt;TransferPatientBed()&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="170" x="355" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-10" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1Vy0sr1FWib1B2Uip8jr-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;29&quot; style=&quot;white-space: pre;&quot;&gt;CHECK 1&lt;br/&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;31&quot;&gt;Department exists ?&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;49&quot; style=&quot;white-space: pre;&quot;&gt;Return Error&lt;br/&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;51&quot;&gt;&quot;Department invalid&quot;&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="180" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-7" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-4" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.552;entryY=0.005;entryDx=0;entryDy=0;entryPerimeter=0;" target="1Vy0sr1FWib1B2Uip8jr-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="263" y="420" />
+            </Array>
+            <mxPoint x="280" y="660" as="sourcePoint" />
+            <mxPoint x="330" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-16" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1Vy0sr1FWib1B2Uip8jr-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-19" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1Vy0sr1FWib1B2Uip8jr-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;29&quot; style=&quot;white-space: pre;&quot;&gt;CHECK 2&lt;br&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;51&quot;&gt; Patient completed ?&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="630" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="540" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-15" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;69&quot; style=&quot;white-space: pre;&quot;&gt;Cancel Transaction  &lt;br/&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;71&quot;&gt;&quot;Patient completed&quot;  &lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="625" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="650" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-23" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1Vy0sr1FWib1B2Uip8jr-21" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="419.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-18" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;69&quot; style=&quot;white-space: pre;&quot;&gt;CALL Sub Procedure&lt;br/&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;71&quot;&gt; FindAvailableBed()&lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="880" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="790" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-25" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1Vy0sr1FWib1B2Uip8jr-26" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1400" y="419.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-28" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1Vy0sr1FWib1B2Uip8jr-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-21" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;29&quot; style=&quot;white-space: pre;&quot;&gt;CHECK 3&lt;br&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;51&quot;&gt; &lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Empty bed found ?&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="1150" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;101&quot; style=&quot;white-space: pre;&quot;&gt;Keep current bed unchanged&lt;br/&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;103&quot;&gt; Return &quot;Department full&quot;  &lt;/span&gt;&lt;/div&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="170" x="1380" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-32" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1Vy0sr1FWib1B2Uip8jr-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;101&quot; style=&quot;white-space: pre;&quot;&gt; Release old bed &lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="145" x="1147.5" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="1300" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="1210" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-36" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1Vy0sr1FWib1B2Uip8jr-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;111&quot; style=&quot;white-space: pre;&quot;&gt; Assign patient to new bed &lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="145" x="1147.5" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-38" edge="1" parent="1" source="1Vy0sr1FWib1B2Uip8jr-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="1Vy0sr1FWib1B2Uip8jr-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-35" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span class=&quot;text-only&quot; data-eleid=&quot;121&quot; style=&quot;white-space: pre;&quot;&gt; Return New_Bed_ID&lt;br/&gt; + Success&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="1145" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="1Vy0sr1FWib1B2Uip8jr-37" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;div data-lark-html-role=&quot;root&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;End&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="160" x="1140" y="940" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
